@@ -85,6 +85,7 @@ sudo bash stand.sh
 | `linux_killercoda/` | Сценарий Killercoda |
 | `windows/training.html` | Тренировочный файл тренажёра Windows |
 
+
 ## Обратная связь
 
 Нашли ошибку? Создайте issue: укажите часть, номер задания и что произошло. Ответы не приводите.
