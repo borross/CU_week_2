@@ -2,17 +2,43 @@
   "title": "Безопасность ОС Linux и Windows. Часть 1: Linux",
   "description": "Учебный сервис «Расписание»: найдите ошибки в правах, разберите журналы и исправьте настройки",
   "details": {
-    "intro": { "text": "intro.md" },
+    "intro": {
+      "text": "intro.md"
+    },
     "steps": [
-      { "title": "Б1. Разведка стенда", "text": "step1.md" },
-      { "title": "Б2. Лишние права на данные", "text": "step2.md", "verify": "verify2.sh" },
-      { "title": "Б3. Журналы и следы атаки", "text": "step3.md", "verify": "verify3.sh" },
-      { "title": "Б4. sudo, SUID и cron", "text": "step4.md", "verify": "verify4.sh" }
+      {
+        "title": "Б1. Разведка: от порта к файлам",
+        "text": "step1.md"
+      },
+      {
+        "title": "Б2. Лишние права на данные",
+        "text": "step2.md",
+        "verify": "verify2.sh"
+      },
+      {
+        "title": "Б3. Журналы и следы атаки",
+        "text": "step3.md",
+        "verify": "verify3.sh"
+      },
+      {
+        "title": "Extra. sudo, SUID и cron (по желанию)",
+        "text": "step4.md"
+      }
     ],
-    "finish": { "text": "finish.md" },
+    "finish": {
+      "text": "finish.md"
+    },
     "assets": {
-      "host01": [ { "file": "stand.sh", "target": "/root", "chmod": "+x" } ]
+      "host01": [
+        {
+          "file": "stand.sh",
+          "target": "/root",
+          "chmod": "+x"
+        }
+      ]
     }
   },
-  "backend": { "imageid": "ubuntu" }
+  "backend": {
+    "imageid": "ubuntu"
+  }
 }
